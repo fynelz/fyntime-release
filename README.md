@@ -29,7 +29,7 @@ All official installers are served from `https://dl.fyntime.com/` and can be ver
 | :--- | :--- | :--- | :--- |
 | `FynTimeSetup-1.0.24+9671f8e.exe` | Windows 64-bit (`x64`) | [Download EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.24+9671f8e.exe) | `9671f8e490d05891f51e65847ba461d0cad79a864c7225d578a5a6f3ba7c29c1` |
 | `FynTimeSetup-1.0.24+3ea99ab-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.24+3ea99ab-arm64.exe) | `3ea99ab23c4892977cfdcf9eb107bc3963477fdc4d146a4e4057d9afea20935a` |
-| `FynTimeSetup-1.0.24+e7ed784-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.24+e7ed784-macos.pkg) | `e7ed784bd65c1eec316bfa363fba28150326c8ee34e7f5fc399457fc106b99a4` |
+| `FynTimeSetup-1.0.24+90e4d78-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.24+90e4d78-macos.pkg) | `90e4d780b0db0a976fc6f102de69921cdcd12c905d937bdd9d8afdd9a0eb75e0` |
 
 ### Verify Checksum
 
@@ -42,7 +42,7 @@ Get-FileHash .\FynTimeSetup-1.0.24+9671f8e.exe -Algorithm SHA256
 Terminal (macOS):
 
 ```bash
-shasum -a 256 FynTimeSetup-1.0.24+e7ed784-macos.pkg
+shasum -a 256 FynTimeSetup-1.0.24+90e4d78-macos.pkg
 ```
 
 ---
