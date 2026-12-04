@@ -27,8 +27,8 @@ All official installers are served from `https://dl.fyntime.com/` and can be ver
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.0.26+c1016e7.exe` | Windows 64-bit (`x64`) | [Download EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+c1016e7.exe) | `c1016e725b921b5c4d1971af705657d9d40f4187aeed911e45bc9cb921df7142` |
-| `FynTimeSetup-1.0.26+3363f8a-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+3363f8a-arm64.exe) | `3363f8ad6ab2b326bbf54f53dcf90beeaa47d2a5c122964bd9bba9a451baec6d` |
+| `FynTimeSetup-1.0.26+5cf4e42.exe` | Windows 64-bit (`x64`) | [Download EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+5cf4e42.exe) | `5cf4e42605338cf477daa071cb65372eda976aa7582d2a673c174bc0565213f5` |
+| `FynTimeSetup-1.0.26+4e6dd73-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+4e6dd73-arm64.exe) | `4e6dd7329b423bc86f9c4aef4eb0004fe4739b0cc4cabe045177c2718beb8b9b` |
 | `FynTimeSetup-1.0.26+4173d07-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+4173d07-macos.pkg) | `4173d07b9991b7a7f807c11699b45026d31dd1b3e439d52d643cfc7df01f3406` |
 
 ### Verify Checksum
@@ -36,7 +36,7 @@ All official installers are served from `https://dl.fyntime.com/` and can be ver
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.0.26+c1016e7.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.0.26+5cf4e42.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):

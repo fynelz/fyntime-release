@@ -21,10 +21,10 @@ AppsAndFeaturesEntries:
     UpgradeCode: '{7F3A1C92-6B4E-4D88-9E21-0A5C3D7F8B12}'
 Installers:
   - Architecture: x64
-    InstallerUrl: https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+c1016e7.exe
-    InstallerSha256: C1016E725B921B5C4D1971AF705657D9D40F4187AEED911E45BC9CB921DF7142
+    InstallerUrl: https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+5cf4e42.exe
+    InstallerSha256: 5CF4E42605338CF477DAA071CB65372EDA976AA7582D2A673C174BC0565213F5
   - Architecture: arm64
-    InstallerUrl: https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+3363f8a-arm64.exe
-    InstallerSha256: 3363F8AD6AB2B326BBF54F53DCF90BEEAA47D2A5C122964BD9BBA9A451BAEC6D
+    InstallerUrl: https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.26+4e6dd73-arm64.exe
+    InstallerSha256: 4E6DD7329B423BC86F9C4AEF4EB0004FE4739B0CC4CABE045177C2718BEB8B9B
 ManifestType: installer
 ManifestVersion: 1.28.0
