@@ -21,28 +21,28 @@ FynTime works as a **companion for Microsoft Family Safety** (preventing tamperi
 
 ---
 
-## Latest Production Release: `v1.0.29` (Windows 10 & 11, macOS)
+## Latest Production Release: `v1.0.30` (Windows 10 & 11, macOS)
 
 All official installers are served from `https://dl.fyntime.com/` and can be verified against the SHA-256 checksums below:
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.0.29+a07c605.exe` | Windows 64-bit (`x64`) | [Download EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.29+a07c605.exe) | `a07c605a44f698b47ded0d818a304856e68540d738f0d0edc12cc9d38f2043ac` |
-| `FynTimeSetup-1.0.29+c3827ec-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.29+c3827ec-arm64.exe) | `c3827ec4f1b970f6a4a160b1ea5011efb25ed352e1ebc66529f7638f95c095e3` |
-| `FynTimeSetup-1.0.29+ea12479-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.29+ea12479-macos.pkg) | `ea124795028bda10fbf5351d2760d38e4b5e078433b6b42f3f557eb8830c6042` |
+| `FynTimeSetup-1.0.30+713171c.exe` | Windows 64-bit (`x64`) | [Download EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.30+713171c.exe) | `713171c5717440a7578f64e78036700aac90960e510a53ad93ce1e88c38cd432` |
+| `FynTimeSetup-1.0.30+fdadbfa-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.30+fdadbfa-arm64.exe) | `fdadbfa188ae11a2e4cb89fa13607372ef445d6d66bb3972a52bb36c0221de9b` |
+| `FynTimeSetup-1.0.30+33557aa-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.30+33557aa-macos.pkg) | `33557aa9e86bd647873e0c8e8627a822f12e74f67f78e1528cc65fdc4b4cf2da` |
 
 ### Verify Checksum
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.0.29+a07c605.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.0.30+713171c.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):
 
 ```bash
-shasum -a 256 FynTimeSetup-1.0.29+ea12479-macos.pkg
+shasum -a 256 FynTimeSetup-1.0.30+33557aa-macos.pkg
 ```
 
 ---
