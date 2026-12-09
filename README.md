@@ -23,13 +23,13 @@ FynTime works as a **companion for Microsoft Family Safety** (preventing tamperi
 
 ## Latest Production Release: `v1.0.30` (Windows 10 & 11, macOS)
 
-The Windows installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.0.30). The macOS installer is served from `https://dl.fyntime.com/`. Verify any of them against the SHA-256 checksums below:
+All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.0.30). Verify any of them against the SHA-256 checksums below:
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
 | `FynTimeSetup-1.0.30+713171c.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.30/FynTimeSetup-1.0.30+713171c.exe) | `713171c5717440a7578f64e78036700aac90960e510a53ad93ce1e88c38cd432` |
 | `FynTimeSetup-1.0.30+fdadbfa-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.30/FynTimeSetup-1.0.30+fdadbfa-arm64.exe) | `fdadbfa188ae11a2e4cb89fa13607372ef445d6d66bb3972a52bb36c0221de9b` |
-| `FynTimeSetup-1.0.30+33557aa-macos.pkg` | macOS | [Download PKG](https://dl.fyntime.com/ftlxq/FynTimeSetup-1.0.30+33557aa-macos.pkg) | `33557aa9e86bd647873e0c8e8627a822f12e74f67f78e1528cc65fdc4b4cf2da` |
+| `FynTimeSetup-1.0.30+33557aa-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.0.30/FynTimeSetup-1.0.30+33557aa-macos.pkg) | `33557aa9e86bd647873e0c8e8627a822f12e74f67f78e1528cc65fdc4b4cf2da` |
 
 ### Verify Checksum
 
