@@ -21,10 +21,10 @@ AppsAndFeaturesEntries:
     UpgradeCode: '{7F3A1C92-6B4E-4D88-9E21-0A5C3D7F8B12}'
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+facd729.exe
-    InstallerSha256: FACD729287475A064A03E8389C5F03F13FF52411FAAF2F9D51F9D123CAC895E7
+    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+08b0514.exe
+    InstallerSha256: 08B0514962A59161B1A541B60BB36BBEFDC78848554DD8427C794C2E7C23F79F
   - Architecture: arm64
-    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+5c70308-arm64.exe
-    InstallerSha256: 5C70308F2BB9357ADAED1BB93F3E1FB9D982DCF213A023AB36C11E691D56768A
+    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+f743972-arm64.exe
+    InstallerSha256: F743972163EBED553A131F868E76189A925BB7AA14DE6084964436AD37FB10F2
 ManifestType: installer
 ManifestVersion: 1.28.0

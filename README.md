@@ -27,8 +27,8 @@ All installers are attached to this repo's [GitHub release](https://github.com/f
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.0.31+facd729.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+facd729.exe) | `facd729287475a064a03e8389c5f03f13ff52411faaf2f9d51f9d123cac895e7` |
-| `FynTimeSetup-1.0.31+5c70308-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+5c70308-arm64.exe) | `5c70308f2bb9357adaed1bb93f3e1fb9d982dcf213a023ab36c11e691d56768a` |
+| `FynTimeSetup-1.0.31+08b0514.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+08b0514.exe) | `08b0514962a59161b1a541b60bb36bbefdc78848554dd8427c794c2e7c23f79f` |
+| `FynTimeSetup-1.0.31+f743972-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+f743972-arm64.exe) | `f743972163ebed553a131f868e76189a925bb7aa14de6084964436ad37fb10f2` |
 | `FynTimeSetup-1.0.31+b74e75d-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.0.31/FynTimeSetup-1.0.31+b74e75d-macos.pkg) | `b74e75d6a4d9e72e252963fd8b2f9b76d81a70d1cf63aee9c4dcd769c9e5c3d9` |
 
 ### Verify Checksum
@@ -36,7 +36,7 @@ All installers are attached to this repo's [GitHub release](https://github.com/f
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.0.31+facd729.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.0.31+08b0514.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):
