@@ -21,30 +21,28 @@ FynTime works as a **companion for Microsoft Family Safety** (preventing tamperi
 
 ---
 
-## Latest Production Release: `v1.0.37` (Windows 10 & 11, macOS)
+## Latest Production Release: `v1.0.38` (Windows 10 & 11, macOS)
 
-Please check your child's available times once after the update.
-
-All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.0.37). Verify any of them against the SHA-256 checksums below:
+All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.0.38). Verify any of them against the SHA-256 checksums below:
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.0.37+1cc80d3.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.37/FynTimeSetup-1.0.37+1cc80d3.exe) | `1cc80d3c92c18bc3727b1fb8b0083bc1eef70cab537d3d6cb31f01bf5370a5d2` |
-| `FynTimeSetup-1.0.37+f433f84-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.37/FynTimeSetup-1.0.37+f433f84-arm64.exe) | `f433f844269293451f0e7c4cdd15435a0d6a5eeb3f412dcbf566244f2b4d24af` |
-| `FynTimeSetup-1.0.37+d7e55c4-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.0.37/FynTimeSetup-1.0.37+d7e55c4-macos.pkg) | `d7e55c44630a7245bb02078126beeac6dde52ff7dd433e718f331e530e9a22d5` |
+| `FynTimeSetup-1.0.38+ae09051.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.38/FynTimeSetup-1.0.38+ae09051.exe) | `ae09051538ad176f6e62530a8c4750770e5c7ecd7dec31d5ae4f9c4db934697b` |
+| `FynTimeSetup-1.0.38+b3e981f-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.38/FynTimeSetup-1.0.38+b3e981f-arm64.exe) | `b3e981fa26d3e6ceab19953162b32345629ee9e070760a7434a638496cf70aae` |
+| `FynTimeSetup-1.0.38+e05c548-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.0.38/FynTimeSetup-1.0.38+e05c548-macos.pkg) | `e05c5489c33e6214d145f805812f1458f7cc5acb80a65e0eacbf7e85b1e3ffa5` |
 
 ### Verify Checksum
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.0.37+1cc80d3.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.0.38+ae09051.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):
 
 ```bash
-shasum -a 256 FynTimeSetup-1.0.37+d7e55c4-macos.pkg
+shasum -a 256 FynTimeSetup-1.0.38+e05c548-macos.pkg
 ```
 
 ---
