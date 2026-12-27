@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: FynEtiq.FynTimeKeeper
-PackageVersion: 1.1.0
+PackageVersion: 1.1.1
 MinimumOSVersion: 10.0.19041.0
 InstallerType: burn
 Scope: machine
@@ -17,14 +17,14 @@ ElevationRequirement: elevatesSelf
 AppsAndFeaturesEntries:
   - DisplayName: FynTime
     Publisher: FynEtiq LLC
-    DisplayVersion: 1.1.0.0
+    DisplayVersion: 1.1.1.0
     UpgradeCode: '{7F3A1C92-6B4E-4D88-9E21-0A5C3D7F8B12}'
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.1.0/FynTimeSetup-1.1.0+ddcbe33.exe
-    InstallerSha256: DDCBE33FBE4179DD295E91247C72DF5CB6C929B053B3F9B3763247D11696BAAA
+    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.1.1/FynTimeSetup-1.1.1+33bcd8c.exe
+    InstallerSha256: 33BCD8C0D16A64F652C4C89DDD4AE7ECF47004549A6FB74F335C0971018EE11C
   - Architecture: arm64
-    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.1.0/FynTimeSetup-1.1.0+48e00c9-arm64.exe
-    InstallerSha256: 48E00C96F3B3028C2435142CE856D052407C71D9678779B080E86E569C77EC58
+    InstallerUrl: https://github.com/fynelz/fyntime-release/releases/download/v1.1.1/FynTimeSetup-1.1.1+97ba0f1-arm64.exe
+    InstallerSha256: 97BA0F1881EFD673F39FEC6BD6BE4071DB3C04B2E13ACC35A3B338F45D4DCA78
 ManifestType: installer
 ManifestVersion: 1.28.0
