@@ -21,28 +21,47 @@ FynTime works as a **companion for Microsoft Family Safety** (preventing tamperi
 
 ---
 
-## Latest Production Release: `v1.0.39` (Windows 10 & 11, macOS)
+## Latest Production Release: `v1.1.0` (Windows 10 & 11, macOS)
 
-All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.0.39). Verify any of them against the SHA-256 checksums below:
+**Apps**
+- Pick your kid's apps in FynTime Keeper on their computer. One tick picks all games.
+- Each app is one line now, with today's time, its group and its limit.
+- After that, a new app your kid installs in the usual place runs at once and shows up in FynTime. You can limit or block it there.
+- On a Windows PC, FynTime stops some new programs by itself. Your kid can ask you for most of them. The request shows the program's name, and its maker if known.
+- Is the program outside the usual folders, such as in Downloads? Then your yes is for today only.
+
+**Limits**
+- Give an app or a group a different limit for each day of the week, and its own available times.
+- Give an available time its own minutes, such as 30 minutes between 7 and 8.
+- Block a whole group for one kid with one tap.
+- Always Allowed: an app, such as one for homework, keeps working when its group's time is over. Screen time still counts.
+- Unlimited today: lift screen time for one day. Tomorrow the limits are back by themselves.
+- Screen time is now counted in full on days with no limit too.
+
+**On a Mac**
+- When screen time is over, the Mac locks and your kid's programs stay open behind the lock.
+- On a Mac, FynTime Keeper now checks every program your child has open. Before, it could miss programs that had been open for a while. After this update, a program that isn't allowed may close. If your child needs it, allow it in the FynTime app.
+
+All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.1.0). Verify any of them against the SHA-256 checksums below:
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.0.39+2ca5735.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.39/FynTimeSetup-1.0.39+2ca5735.exe) | `2ca573509e371ddf2673c21fc68cf98496a3d00ea8db4bd34f3f321b7c0b29ae` |
-| `FynTimeSetup-1.0.39+a6e1935-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.0.39/FynTimeSetup-1.0.39+a6e1935-arm64.exe) | `a6e19356292164de1bda77d0bdc7e10246158f4297f2b2e6f82c28fcb101dd9a` |
-| `FynTimeSetup-1.0.39+2c59151-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.0.39/FynTimeSetup-1.0.39+2c59151-macos.pkg) | `2c59151768cafac3b7cc40a936d52b99f4a4230b141782a9ecf7eeb1c8b3ec12` |
+| `FynTimeSetup-1.1.0+ddcbe33.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.0/FynTimeSetup-1.1.0+ddcbe33.exe) | `ddcbe33fbe4179dd295e91247c72df5cb6c929b053b3f9b3763247d11696baaa` |
+| `FynTimeSetup-1.1.0+48e00c9-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.0/FynTimeSetup-1.1.0+48e00c9-arm64.exe) | `48e00c96f3b3028c2435142ce856d052407c71d9678779b080e86e569c77ec58` |
+| `FynTimeSetup-1.1.0+4d05e3d-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.1.0/FynTimeSetup-1.1.0+4d05e3d-macos.pkg) | `4d05e3dfe61034df493fd75d391094239e0eabe872a4e17d5094e1b4f386f194` |
 
 ### Verify Checksum
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.0.39+2ca5735.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.1.0+ddcbe33.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):
 
 ```bash
-shasum -a 256 FynTimeSetup-1.0.39+2c59151-macos.pkg
+shasum -a 256 FynTimeSetup-1.1.0+4d05e3d-macos.pkg
 ```
 
 ---
