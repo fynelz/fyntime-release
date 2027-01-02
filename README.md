@@ -21,40 +21,38 @@ FynTime works as a **companion for Microsoft Family Safety** (preventing tamperi
 
 ---
 
-## Latest Production Release: `v1.1.4` (Windows 10 & 11, macOS)
+## Latest Production Release: `v1.1.5` (Windows 10 & 11, macOS)
 
-FynTime Keeper 1.1.4 counts app and group time more accurately.
+FynTime Keeper 1.1.5 is an update for Windows. On a Mac, FynTime Keeper 1.1.4 is still the newest version.
 
-An app that stays running in the background with no open window no longer uses up its group's time. On Windows, a minimized Microsoft Store app, such as Calculator, no longer uses up its group's time.
+FynTime Keeper now recognizes more games and apps by name, such as VALORANT. When your kid asks to open VALORANT, the request shows the game's name.
 
-On Windows, time spent in Steam's own window now counts under Steam. For new setups and newly added kids, Steam is no longer placed in the Games group. If Steam is already in Games in your family, it stays there.
+App and group time is now more accurate right after your kid opens an app. Today's time in FynTime now stays right even if the computer's clock is wrong.
 
-On Windows, when your kid has a blocked app to ask about, "Ask a Parent" now appears at the top of the FynTime Keeper window. If you finish Windows setup offline, FynTime Keeper no longer shows the PC as connected until it links your kid online.
+You may have a computer where you have not picked apps yet. FynTime now also counts the time of common apps there, such as Chrome and Roblox, in the app list and group totals. Your limits work as before.
 
-On a Mac, when you block an app, the notice now tells your kid that a parent blocked it. Long status messages in your kid's FynTime Keeper window now show in full instead of being cut off. FynTime Web Guard now shows the FynTime icon in Launchpad. Staying on one website on a Mac without switching away now counts as one visit. FynTime now alerts you if a Mac's lock screen and time warnings stop working.
+Extra time or a block that you give for one day now ends with that day, even if the computer was asleep or offline at midnight.
 
-During Mac setup, FynTime Keeper now shows a message while it checks the Mac's accounts. If your own Mac account is already logged in, setup now opens there or tells you how to continue.
+On fyntime.com, you can now give extra time on a day that has available times but no daily limit.
 
-In FynTime summary emails, "Most used" now counts only active app time on computers. The "New apps" list no longer includes system files or FynTime's own apps. FynTime's own apps also no longer appear in Observed Apps. On fyntime.com, the Apps tab no longer shows Windows examples for kids who only use a Mac.
+This update also brings stronger protection on Windows.
 
-This update also brings stronger protection on Windows and Mac.
+To get 1.1.5 now, download it from fyntime.com/downloads and install it on your kid's Windows computer.
 
-To get 1.1.4 now, download it from fyntime.com/downloads and install it on your kid's computer.
-
-All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.1.4). Verify any of them against the SHA-256 checksums below:
+All installers are attached to this repo's [GitHub release](https://github.com/fynelz/fyntime-release/releases/tag/v1.1.5). Verify any of them against the SHA-256 checksums below:
 
 | Package | Platform | Download URL | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| `FynTimeSetup-1.1.4+8821baa.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.4/FynTimeSetup-1.1.4+8821baa.exe) | `8821baa128f40509b082232bbe711edd7cf47e7f027fb15b3ae4682dc4429d14` |
-| `FynTimeSetup-1.1.4+81fac2c-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.4/FynTimeSetup-1.1.4+81fac2c-arm64.exe) | `81fac2ceb9342e333e58ebe090a5196c0cb91fc87cb277d708ebcd8298c4d8a4` |
-| `FynTimeSetup-1.1.4+2e80c12-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.1.4/FynTimeSetup-1.1.4+2e80c12-macos.pkg) | `2e80c129f2bb7546a3599775e8bfb7b3ede3dc4ea4174b0d237c20dcead7c43d` |
+| `FynTimeSetup-1.1.5+959edce.exe` | Windows 64-bit (`x64`) | [Download EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.5/FynTimeSetup-1.1.5+959edce.exe) | `959edce20875d18e360884354eb1255296c48c9daf09d30570218aa366cbfa91` |
+| `FynTimeSetup-1.1.5+0b7643a-arm64.exe` | Windows ARM64 (`arm64`) | [Download ARM64 EXE](https://github.com/fynelz/fyntime-release/releases/download/v1.1.5/FynTimeSetup-1.1.5+0b7643a-arm64.exe) | `0b7643ae2f2359f5227e403c7aee5013c1e0cedef8c60e39ecefbd4a2829dfc8` |
+| `FynTimeSetup-1.1.4+2e80c12-macos.pkg` | macOS | [Download PKG](https://github.com/fynelz/fyntime-release/releases/download/v1.1.5/FynTimeSetup-1.1.4+2e80c12-macos.pkg) | `2e80c129f2bb7546a3599775e8bfb7b3ede3dc4ea4174b0d237c20dcead7c43d` |
 
 ### Verify Checksum
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\FynTimeSetup-1.1.4+8821baa.exe -Algorithm SHA256
+Get-FileHash .\FynTimeSetup-1.1.5+959edce.exe -Algorithm SHA256
 ```
 
 Terminal (macOS):
